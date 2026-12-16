@@ -1,0 +1,16 @@
+{
+  "build": "after",
+  "dispatched": {
+    "defaultPrevented": true,
+    "eventFiles": [
+      "Screenshot 2026-12-15 at 10.00.00 AM.png (image/png)"
+    ],
+    "eventFilePath": "/tmp/orca-finder-paste-desktop-HKSwyM/Desktop/Screenshot 2026-12-15 at 10.00.00 AM.png"
+  },
+  "composerText": "Image #1",
+  "imageReferencePills": 1,
+  "imageThumbnails": 1,
+  "thumbnailSources": [
+    "blob:file:///4cd1d2cf-a514-4809-8306-dd92b55d4685"
+  ]
+}

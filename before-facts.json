@@ -1,0 +1,16 @@
+{
+  "build": "before",
+  "dispatched": {
+    "defaultPrevented": true,
+    "eventFiles": [
+      "Screenshot 2026-12-15 at 10.00.00 AM.png (image/png)"
+    ],
+    "eventFilePath": "/tmp/orca-finder-paste-desktop-PuSMKz/Desktop/Screenshot 2026-12-15 at 10.00.00 AM.png"
+  },
+  "composerText": "Screenshot 2026-12-15 at 10.00.00 AM \nImage #1",
+  "imageReferencePills": 1,
+  "imageThumbnails": 1,
+  "thumbnailSources": [
+    "blob:file:///7732143e-2925-4ba3-bae2-ee3258079817"
+  ]
+}

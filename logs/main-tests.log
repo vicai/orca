@@ -1,0 +1,59 @@
+
+ RUN  v5.1.2 <repo>
+
+ × |node-shared| src/shared/native-chat/input/composer/native-chat-clipboard-event.test.ts > reads the name Finder shows for a copied file as its label, not prompt text 6ms
+   → expected false to be true // Object.is equality
+ ✓ |node| src/renderer/src/components/native-chat/paste/finder-paste-composer.test.tsx > a Finder copy with its extension shown attaches the copied file instead of typing its name 21ms
+ × |node| src/renderer/src/components/native-chat/paste/finder-paste-composer.test.tsx > a Finder copy with its extension hidden, as for screenshots attaches the copied file instead of typing its name 10ms
+   → expected [ Array(1) ] to deeply equal []
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  |node| src/renderer/src/components/native-chat/paste/finder-paste-composer.test.tsx > a Finder copy with its extension hidden, as for screenshots attaches the copied file instead of typing its name
+AssertionError: expected [ Array(1) ] to deeply equal []
+
+- Expected
++ Received
+
+- []
++ [
++   [
++     "Screenshot 2026-12-15 at 10.00.00 AM",
++   ],
++ ]
+
+ ❯ src/renderer/src/components/native-chat/paste/finder-paste-composer.test.tsx:109:49
+    107|     })
+    108|
+    109|     expect(composer.insertTypedText.mock.calls).toEqual([])
+       |                                                 ^
+    110|     expect(
+    111|       composer.continueFiles.mock.calls.map(([reserved]) => reserved.m…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  |node-shared| src/shared/native-chat/input/composer/native-chat-clipboard-event.test.ts > reads the name Finder shows for a copied file as its label, not prompt text
+AssertionError: expected false to be true // Object.is equality
+
+- Expected
++ Received
+
+- true
++ false
+
+ ❯ src/shared/native-chat/input/composer/native-chat-clipboard-event.test.ts:10:5
+      8|       '/Users/me/Desktop/Capture d’e\u0301cran 2026-12-15 a\u0300 10.0…
+      9|     ])
+     10|   ).toBe(true)
+       |     ^
+     11| })
+     12|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  2 failed (2)
+      Tests  2 failed | 1 passed (3)
+   Start at  09:41:37
+   Duration  3.73s (transform 72%, import 17%, environment 6%, setup 2%, tests 1%, worker 1%)
+

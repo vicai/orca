@@ -1,0 +1,12 @@
+
+ RUN  v5.1.2 <repo>
+
+ ✓ |node-shared| src/shared/native-chat/input/composer/native-chat-clipboard-event.test.ts > reads the name Finder shows for a copied file as its label, not prompt text 2ms
+ ✓ |node| src/renderer/src/components/native-chat/paste/finder-paste-composer.test.tsx > a Finder copy with its extension shown attaches the copied file instead of typing its name 22ms
+ ✓ |node| src/renderer/src/components/native-chat/paste/finder-paste-composer.test.tsx > a Finder copy with its extension hidden, as for screenshots attaches the copied file instead of typing its name 3ms
+
+ Test Files  2 passed (2)
+      Tests  3 passed (3)
+   Start at  09:40:57
+   Duration  3.92s (transform 69%, import 18%, environment 10%, setup 2%, tests 1%, worker 1%)
+
